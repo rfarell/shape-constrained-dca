@@ -3,8 +3,8 @@
 Code, frozen configurations, fitted models, and saved scores for
 
 > R. Farell, J. E. Bickel, and C. Bajaj. *Shape-Constrained Bayesian Decline Curves for Joint
-> Oil, Gas, and Water Forecasting From Short Production Histories in the Bakken.* Manuscript
-> submitted to Geoenergy Science and Engineering, 2026.
+> Oil, Gas, and Water Forecasting From Short Production Histories.* Manuscript submitted to
+> Geoenergy Science and Engineering, 2026.
 
 The model learns nonnegative continuous-time oil, gas, and water rates for each well and
 integrates them into volumes. It samples complete joint trajectories conditioned on the static
